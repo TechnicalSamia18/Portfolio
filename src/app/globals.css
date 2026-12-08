@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Theme tokens (light) ---------- */
+:root {
+  --cream: #FFF6F1; --plum: #3B2A3F; --mute: #6B566F; --mauve: #8E6C88; --ink: #3B2A3F;
+  --surf: #FFFFFF; --paper: #FFFFFF; --bd: #3B2A3F;
+  --lilac: #DCC7E0; --blush: #F8D9D6; --peach: #F5C2A8; --coral: #E8998D; --mint: #C9E6D6; --butter: #FBE8A6;
+  --m-line: #3B2A3F; --m-w: #FFFFFF; --m-cheek: #F5A9A0; --m-peach: #F5C2A8; --m-blush: #F8D9D6;
+  --m-lilac: #DCC7E0; --m-coral: #E8998D; --m-butter: #FBE8A6; --m-pleat: #C9B4CC; --m-shadow: none;
+  --tape: rgba(245, 194, 168, 0.75); --err: #9B3A4A;
+  color-scheme: light;
+}
+/* ---------- Dark: every pastel becomes a deeper jewel tone ---------- */
+:root[data-theme='dark'] {
+  --cream: #16101A; --plum: #EFE4E8; --mute: #B9A8BF; --mauve: #BFA0C0;
+  --surf: #211828; --paper: #271D2E; --bd: #5C4964;
+  --lilac: #43386A; --blush: #5A3858; --peach: #523C52; --coral: #B64F6B; --mint: #27545A; --butter: #34457A;
+  --m-line: #3B2A3F; --m-w: #F3E9F1; --m-cheek: #F0A0A6; --m-peach: #EBB9A2; --m-blush: #EBCDD0;
+  --m-lilac: #D3BFE0; --m-coral: #E39A92; --m-butter: #EBD79A; --m-pleat: #C9B4CC;
+  --m-shadow: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.45));
+  --tape: rgba(160, 110, 140, 0.5); --err: #FF9DAA;
+  color-scheme: dark;
+}
+
+@layer base {
+  html { scroll-padding-top: 110px; }
+  body {
+    @apply bg-cream font-body text-[17px] leading-[1.65] text-plum antialiased;
+    min-height: 100vh;
+    overflow-x: clip;
+    background-attachment: fixed;
+    background-image:
+      radial-gradient(circle at 12% 8%, #F8D9D6 0, transparent 28%),
+      radial-gradient(circle at 92% 30%, #DCC7E0 0, transparent 26%),
+      radial-gradient(circle at 20% 95%, #C9E6D6 0, transparent 24%);
+  }
+  :root[data-theme='dark'] body {
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(130, 50, 100, 0.26) 0, transparent 30%),
+      radial-gradient(circle at 92% 30%, rgba(70, 70, 150, 0.26) 0, transparent 28%),
+      radial-gradient(circle at 20% 95%, rgba(40, 100, 110, 0.2) 0, transparent 26%);
+  }
+  h1, h2, h3 { @apply font-disp font-extrabold leading-[1.1]; }
+  button { @apply cursor-pointer; }
+  :focus-visible { outline: 3px solid var(--mauve); outline-offset: 3px; }
+  ::selection { background: var(--lilac); }
+}
+
+/* ---------- Reusable pieces ---------- */
+@layer components {
+  .btn {
+    @apply inline-flex items-center gap-2 rounded-[14px] border-2 border-bd bg-coral px-[18px] py-[9px] font-extrabold text-plum shadow-sticker transition duration-100 hover:-translate-y-0.5 hover:shadow-[0_6px_0_var(--bd)] active:translate-y-1 active:shadow-none;
+  }
+  .btn-alt { @apply bg-surf; }
+  .btn:disabled { @apply cursor-not-allowed opacity-60 shadow-none; }
+  .chip { @apply rounded-full border-2 border-bd bg-surf px-4 py-1 text-[15px] font-extrabold text-plum transition hover:bg-blush; }
+  .chip[aria-pressed='true'] { @apply bg-lilac shadow-sticker; }
+  .tag { @apply inline-block rounded-full border-[1.5px] border-bd bg-mint px-2.5 text-xs font-extrabold text-plum; }
+  .done { @apply mb-2 inline-block rounded-full border-[1.5px] border-bd bg-mint px-2.5 text-xs font-extrabold text-plum; }
+  .done-wip { @apply bg-butter; }
+  .hand { @apply font-hand text-2xl font-semibold text-mauve; }
+  .hint { @apply text-sm font-semibold text-mute; }
+  .input { @apply mt-1.5 block w-full rounded-xl border-2 border-bd bg-surf px-3.5 py-2.5 text-plum placeholder:text-mute; }
+  .input:focus { outline: 3px solid var(--lilac); outline-offset: 1px; }
+
+  /* Polaroid card: paper, tape strip, handwritten caption */
+  .pol {
+    @apply relative block rounded-md bg-paper p-2.5 pb-3 text-plum no-underline transition-transform duration-200;
+    box-shadow: 0 14px 26px -14px rgba(59, 42, 63, 0.45);
+    transform: rotate(var(--r, -1.5deg));
+  }
+  .pol::before {
+    content: ''; position: absolute; top: -11px; left: 50%; width: 76px; height: 22px; margin-left: -38px;
+    background: var(--tape); transform: rotate(-3deg); z-index: 2;
+  }
+  a.pol:hover, a.pol:focus-visible, button.pol:hover { transform: rotate(0) translateY(-6px) scale(1.02); }
+  .im { @apply relative grid aspect-[4/3] place-items-center overflow-hidden rounded bg-gradient-to-br from-lilac to-blush bg-cover bg-center; }
+  .im-b { @apply from-mint to-lilac; } .im-c { @apply from-peach to-blush; } .im-d { @apply from-butter to-peach; }
+  .im::after { content: '✦'; position: absolute; left: 12px; top: 6px; font-size: 22px; color: rgba(255, 255, 255, 0.85); }
+  .cap { @apply pt-2 text-center font-hand text-[23px] font-semibold leading-[1.15] text-plum; }
+  .cap small { @apply block font-body text-[13px] font-semibold text-mute; }
+
+  .stick { @apply block rounded-[4px_4px_18px_4px] p-4 pb-3.5 text-left text-[15px] text-plum no-underline shadow-[0_8px_14px_-10px_rgba(59,42,63,0.5)] transition-transform duration-150 hover:-translate-y-1; transform: rotate(var(--r, 1deg)); }
+  .stick b { @apply block font-hand text-2xl font-semibold leading-[1.1]; }
+
+  .card { @apply rounded-2xl border-2 border-bd bg-surf p-4 shadow-[0_4px_0_var(--blush)]; }
+  .tl { @apply m-0 list-none border-l-[3px] border-dashed border-mauve py-0 pl-[22px]; }
+  .tl > li { @apply relative mb-6 pl-3.5; }
+  .tl > li::before { content: ''; position: absolute; left: -34px; top: 8px; width: 16px; height: 16px; border-radius: 9999px; background: var(--coral); border: 2px solid var(--bd); }
+}
+@layer utilities {
+  .skip-link { @apply absolute -left-[999px] top-2 z-[99] rounded-xl bg-plum px-3.5 py-2 text-cream focus:left-2.5; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Book spines: dark theme blends each book colour into the deep background */
+@layer components {
+  .spine { @apply w-[46px] flex-none overflow-hidden text-ellipsis whitespace-nowrap rounded-t-md border-2 border-b-0 border-bd px-0 py-2.5 text-[13px] font-extrabold text-plum transition-transform hover:-translate-y-3 aria-pressed:-translate-y-3 aria-pressed:shadow-[0_0_0_3px_var(--butter)]; writing-mode: vertical-rl; background: var(--c); height: var(--h); }
+}
+:root[data-theme='dark'] .spine { background: color-mix(in srgb, var(--c) 30%, #2a2040); }

@@ -1,0 +1,1525 @@
+{
+ "projects": [
+  {
+   "id": "alert-box",
+   "t": "Team Alert Box (RevPulse)",
+   "topic": "web",
+   "st": "done",
+   "fl": 1,
+   "e": "🔔",
+   "c": "d",
+   "img": "/images/projects/alert-box/signin.jpg",
+   "stack": "Fastn, HubSpot API, Google Drive API, Slack, Telegram, Discord, Google Sheets",
+   "sum": "Alerts from your CRM and client files, delivered to the tools your team already uses. A multi-tenant B2B SaaS built on Fastn for the Fastn Online Hackathon 2026.",
+   "prob": "Small agencies and sales teams miss new leads, new deals and client documents because the data lives in tools nobody is watching. Each customer needs alerts from their own HubSpot and Google Drive, delivered the moment something important happens, in the place the team actually looks.",
+   "build": [
+    "Multi-tenant workspaces: every customer connects their own HubSpot and Google Drive, and one workspace can never see another workspace's data.",
+    "Alert routing: choose where notifications go — Slack, Telegram or Discord — with a Google Sheets audit log recording everything that was sent.",
+    "A sign-in flow for work email with ready-made demo workspaces (Acme Corp, Beta Agency and an operator account) so reviewers can try both sides of a tenant.",
+    "Built for the Fastn Online Hackathon 2026 and awarded first place (international)."
+   ],
+   "res": "First place (international) in the Fastn Online Hackathon 2026, deployed and open to try with a demo workspace.",
+   "context": "Fastn Online Hackathon 2026 — 1st place (international)",
+   "date": "2026",
+   "r": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TechnicalSamia18/Alert-Box-"
+    },
+    {
+     "label": "Live",
+     "url": "https://alert-box-five.vercel.app/"
+    }
+   ],
+   "gallery": [
+    {
+     "img": "/images/projects/alert-box/signin.jpg",
+     "alt": "Team Alert Box sign-in page: work email and password on the right, product pitch and integration badges for HubSpot, Google Drive, Slack, Google Sheets, Telegram and Discord on the left"
+    }
+   ]
+  },
+  {
+   "id": "radar",
+   "t": "Radar — job tracker for CS students in Pakistan",
+   "topic": "web",
+   "st": "done",
+   "fl": 1,
+   "e": "📡",
+   "c": "c",
+   "img": "/images/projects/radar/landing.jpg",
+   "stack": "Next.js, TypeScript, GitHub Actions (daily watcher), open hiring feeds (Workable, Greenhouse, Lever, Ashby)",
+   "sum": "Radar checks Pakistani software houses every morning. When a company publishes its jobs openly, Radar brings in the real openings, scores each one against your resume, explains the score, warns you about eligibility catches, and tracks your application until you hear back.",
+   "prob": "Internships and junior roles at Pakistani software houses are spread across company websites, hiring platforms and private groups, so students keep missing them, losing track of which ones they are eligible for, and forgetting where they applied.",
+   "build": [
+    "A GitHub Actions watcher visits each company on the list every morning and reads openings from open hiring-platform feeds, keeping tech roles in Pakistan or open-remote.",
+    "Careers-page alerts for companies with a plain careers page: Radar tells you when the page changes instead of guessing what the new jobs are.",
+    "A fit score with reasons (\"74% fit · Has: React, Node.js · Missing: REST APIs\"), with senior and lead roles capped low because they are not realistic for a student.",
+    "Eligibility warnings, one line each: graduates only, a higher CGPA, years of experience, a city you did not pick, a passed deadline. Warnings never hide an opening.",
+    "Resume skills detected in your browser (the PDF never leaves your device), paste-in openings from anywhere else, a dated Saved → Applied → Interview → Offer/Rejected tracker, and CSV export."
+   ],
+   "res": "Measured over 43 Pakistani software houses: 3 publish open hiring feeds (50 openings on the first day, 33 of them tech roles), 34 careers pages are watched for changes, and anything else can be pasted in. Fully client-side: no account, no server, no database.",
+   "context": "Personal tool, used daily",
+   "date": "November 2026",
+   "r": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TechnicalSamia18/radar-frontend"
+    },
+    {
+     "label": "Live",
+     "url": "https://radar-frontend-pi.vercel.app/"
+    }
+   ],
+   "gallery": [
+    {
+     "img": "/images/projects/radar/landing.jpg",
+     "alt": "Radar landing page: real openings from Pakistani software houses, and exactly how you fit, next to a radar illustration flagging an 82% fit frontend intern role in Lahore"
+    },
+    {
+     "img": "/images/projects/radar/dashboard.jpg",
+     "alt": "Radar dashboard showing live openings scored against a resume, with fit percentages, has/missing skills and eligibility warnings"
+    }
+   ]
+  },
+  {
+   "id": "feelora",
+   "t": "Feelora — a gentle AI space for alexithymia",
+   "topic": "web",
+   "st": "done",
+   "fl": 1,
+   "e": "🌸",
+   "c": "b",
+   "img": "/images/projects/feelora/home.jpg",
+   "stack": "HTML, CSS, vanilla JavaScript, Gemini 2.5 Flash (server-side agent), Vercel serverless functions",
+   "sum": "Feelora helps people who struggle to name emotions (alexithymia, which is common with autism, ADHD and anxiety) explore what they feel through body sensations, journaling, and a real AI agent that never tells you what you feel.",
+   "prob": "Alexithymia makes it hard to put feelings into words. Generic chatbots happily tell you what you are feeling, which is exactly the wrong thing: the point is to help you find your own words, safely.",
+   "build": [
+    "Flora, a Gemini-powered agent with a strict persona: tentative language only, one gentle question at a time, no idioms, \"I don't know\" respected, never infers emotion from voice or tone, never diagnoses, with a direct safety response when someone is in danger.",
+    "Body-cue reading on request only: a separate \"help me understand\" button lets Flora read a journal entry and connect body signals (\"my chest hurts\") to likely feelings, as tentative guesses.",
+    "Mood check-ins with illustrated tiles, journaling, grounding exercises, voice input and a local history, all working without an account.",
+    "The API key never reaches the browser: the agent core runs as Vercel serverless functions (and a local Node server), and the chat badge diagnoses the setup precisely (green / yellow with reason / demo mode).",
+    "Flora's replies use plain punctuation only, keeping the language literal and easy to read for alexithymia users."
+   ],
+   "res": "A deployed, fully working app used for the DevFest Pakistan 2026 Buildathon (\"Agents of Change\") and the university HCI PBL: Technology for Persons with Special Abilities.",
+   "context": "DevFest Pakistan 2026 Buildathon (\"Agents of Change\") and HCI PBL",
+   "date": "2026",
+   "r": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TechnicalSamia18/Alexithymia"
+    },
+    {
+     "label": "Live",
+     "url": "https://alexithymia.vercel.app/"
+    }
+   ],
+   "gallery": [
+    {
+     "img": "/images/projects/feelora/home.jpg",
+     "alt": "Feelora home screen: How are you feeling today? with Chat with Flora and Speak to Flora cards, mood tiles for calm, sad, anxious, angry and joyful, and a sleeping cat on a blossom branch"
+    }
+   ]
+  },
+  {
+   "id": "dead-mans-gaze",
+   "t": "Dead Man's Gaze",
+   "topic": "game",
+   "st": "done",
+   "e": "👁️",
+   "c": "b",
+   "stack": "JavaScript, MediaPipe face tracking, Web Speech API, browser 3D rendering",
+   "sum": "They only move when you blink. A first-person survival horror game for the browser, played with your eyes and voice: walk deep into Hollow Creek Graveyard by lantern light, find the altar hidden at its heart — and survive what waits beneath it.",
+   "prob": "Kiroween's Frankenstein category asked for real-time computer vision, speech recognition and 3D rendering stitched into one browser app. The twist here is that your own body is the controller: blinking is the enemy's move button and your microphone is a weapon with real risk.",
+   "build": [
+    "Blink detection with MediaPipe face tracking running entirely in the browser (no video frames leave your device): whatever you hold in your gaze cannot move, but every blink lets the dead lurch closer.",
+    "Voice spells with the Web Speech API: five binding words (begone, ignite, silence, reveal, rest), whisper to stay quiet because hounds hunt by sound, shout for a stronger effect that everything hears.",
+    "Head turning to glance (±65°), double-blink to confirm, and closed eyes for two seconds for Grave Sight — with a full keyboard fallback for every action, so the game is playable with no camera or microphone.",
+    "Six parts of the graveyard with different enemy behaviours: Weeping Stones that step on blinks, Crawlers that rush when unseen, eyeless Whisper-Hounds that hunt spoken words, the Wailing Ghost, Hollow Decoys, and the giant stalker beneath the altar.",
+    "A short blink calibration after the gate slams, and a CSP plus sandboxed worker that blocks the tracking runtime's telemetry."
+   ],
+   "res": "A complete browser horror game built for Kiroween 2026, playable with webcam and microphone or keyboard only.",
+   "context": "Kiroween 2026 hackathon — Frankenstein category (international)",
+   "date": "October 2026",
+   "r": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TechnicalSamia18/dead-man-s-gaze-kiroween"
+    },
+    {
+     "label": "Play",
+     "url": "https://dead-mans-gaze-f2d2kzi95-technicalsamia18.vercel.app/"
+    }
+   ]
+  },
+  {
+   "id": "syspulse",
+   "t": "SysPulse — OS resource, process & storage guardian",
+   "topic": "soft",
+   "st": "done",
+   "e": "🛡️",
+   "c": "d",
+   "stack": "Python, Streamlit, psutil, ThreadPoolExecutor, mutex synchronisation, MD5",
+   "sum": "A unified user-space OS utility with a live web dashboard that demonstrates core operating-system mechanisms in real time: socket-to-process mapping, process states and signalling, inode metadata, thread pools with mutex synchronisation, and parallel speedup benchmarking.",
+   "prob": "OS course concepts such as process states, signals, sockets and thread synchronisation stay abstract on a slide. This project turns them into a tool you can watch working on your own machine, with real numbers.",
+   "build": [
+    "Process Guardian tab: a port scanner that maps every open socket to its owning PID, PPID, process name and RAM usage via psutil, plus a zombie detector that identifies stuck processes and their parents.",
+    "Graceful vs force termination (SIGTERM and SIGKILL) behind a confirmation guard, with live KPI cards for CPU, RAM, open ports and zombie count.",
+    "Storage Profiler tab: a duplicate file finder that groups by size, skips hard links via (st_dev, st_ino), pre-filters with a 4 KB partial hash and confirms with full MD5.",
+    "A ThreadPoolExecutor benchmark (1, 2 and 4 workers) with a mutex-locked shared store and a wall-clock speedup chart that demonstrates parallel disk-I/O overlap.",
+    "Safe deletion keeps one original per duplicate set, and a generated demo dataset (76 files, 20 duplicate sets) makes the benchmark repeatable."
+   ],
+   "res": "A working Streamlit dashboard on Windows, Linux and macOS that makes OS mechanisms measurable and visible in real time.",
+   "context": "Operating systems coursework project",
+   "r": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TechnicalSamia18/SysPulse-Lightweight-OS-Resource-Process-Storage-Guardian"
+    }
+   ]
+  },
+  {
+   "id": "safilo",
+   "t": "Safilo Ice-cream: Concept Website",
+   "topic": "web",
+   "st": "done",
+   "fl": 1,
+   "e": "🍦",
+   "c": "c",
+   "img": "/images/projects/safilo/hero.jpg",
+   "stack": "HTML, CSS, JavaScript, Canvas",
+   "sum": "An unofficial concept website for Safilo, a Pakistani juice, shake and scoop ice-cream brand, with a scroll animation that drops a scoop into a cup.",
+   "prob": "A pitch to show what a modern, playful website for Safilo could look like, with flavours, prices, drinks and branch locations on one scrolling page.",
+   "build": [
+    "A scroll-driven hero: 109 image frames are preloaded and drawn on a canvas as you scroll, so a scoop drops into the cup, lands, and a second scoop arrives. It follows the visitor’s reduced-motion setting.",
+    "A flavour picker with ten flavours: tapping a cup shows its photo and tagline, with the small cup, large cup, half-litre and one-litre prices underneath.",
+    "A drinks section for fresh juices, shakes, cocktails and lassi, with a short price list.",
+    "Branch locations for Islamabad, Rawalpindi and Lahore, plus a section of real counter photos.",
+    "Plain HTML, CSS and JavaScript with no framework, a mobile menu that announces whether it is open, a skip link and labelled buttons."
+   ],
+   "res": "A complete single-page concept site, built in a day, with a standalone version that opens as a single file.",
+   "context": "Concept design for a pitch (unofficial, not affiliated with Safilo)",
+   "date": "October 2026",
+   "r": [],
+   "gallery": [
+    {
+     "img": "/images/projects/safilo/hero.jpg",
+     "alt": "Safilo home page with a scoop of strawberry ice-cream above a Safilo cup"
+    },
+    {
+     "img": "/images/projects/safilo/scroll-animation.jpg",
+     "alt": "Scroll animation: the scoop drops into the cup and lands sweet"
+    },
+    {
+     "img": "/images/projects/safilo/flavour-picker.jpg",
+     "alt": "Flavour picker showing Mango with cup, half-litre and one-litre prices"
+    },
+    {
+     "img": "/images/projects/safilo/drinks.jpg",
+     "alt": "Drinks section with fresh juices, shakes, cocktails and lassi"
+    },
+    {
+     "img": "/images/projects/safilo/locations.jpg",
+     "alt": "Branch locations in Islamabad, Rawalpindi and Lahore"
+    }
+   ]
+  },
+  {
+   "id": "hands-free",
+   "t": "Hands-free control suite",
+   "topic": "vision",
+   "st": "done",
+   "fl": 1,
+   "e": "🖐️",
+   "c": "d",
+   "img": "/images/projects/hands-free/volume-control.jpg",
+   "stack": "Python, OpenCV, MediaPipe, pynput, pyautogui, pycaw",
+   "sum": "Control a computer with your hands and a webcam: type on a virtual keyboard, move the mouse and change the volume with no physical device.",
+   "prob": "Typing and pointing normally need a keyboard and a mouse. These projects explore how far an ordinary webcam and hand tracking can replace them, for touchless and more accessible computing.",
+   "build": [
+    "Virtual Hand Gesture Keyboard: 21-point hand tracking with the MediaPipe Tasks API and a local model file, so it works offline, with an on-screen keyboard drawn in OpenCV and real key presses sent with pynput.",
+    "Gesture Mouse and Volume Control: the left hand moves the cursor and clicks by bending the index finger; the right hand mutes with an open palm, unmutes with a fist and sets the volume by pinching.",
+    "Gesture Control System: a Python window with one button per module (mouse, volume and others) that starts the camera and runs the chosen mode, with a status label.",
+    "Debounced clicks and smoothed volume changes, so small hand movements do not cause repeated clicks or sudden jumps."
+   ],
+   "res": "Three working programs that need only a standard webcam. Ideas such as brightness control, screenshots and an air-drawing mode are written up as next steps.",
+   "context": "Artificial Intelligence PBL, ICAT 2 and Software Engineering PBL, NUTECH",
+   "team": "The AI presentation lists M. Abubakar, Eesa Khurram, Isra Saad and Samia Rehman. The AI report is submitted by Samia Rehman.",
+   "r": [
+    {
+     "label": "Virtual keyboard",
+     "url": "https://github.com/TechnicalSamia18/Virtual-Keyboard-Computer-vision-"
+    },
+    {
+     "label": "Gesture control system",
+     "url": "https://github.com/TechnicalSamia18/Gesture-Control-"
+    },
+    {
+     "label": "Mouse and volume",
+     "url": "https://github.com/TechnicalSamia18/handGestureControl-and-volume-Python"
+    }
+   ],
+   "gallery": [
+    {
+     "img": "/images/projects/hands-free/volume-control.jpg",
+     "alt": "Right-hand pinch setting the volume to 53 percent, with the hand landmarks drawn over the webcam feed"
+    },
+    {
+     "img": "/images/projects/hands-free/mute.jpg",
+     "alt": "Open palm on the right hand muting the system, shown as MUTED on screen"
+    },
+    {
+     "img": "/images/projects/hands-free/mouse.jpg",
+     "alt": "Left-hand mouse control mode with the hand landmarks overlaid"
+    },
+    {
+     "img": "/images/projects/hands-free/use-case-diagram.jpg",
+     "alt": "Use case diagram of the gesture-based control system"
+    }
+   ]
+  },
+  {
+   "id": "vulnerability-checker",
+   "t": "Vulnerability Checker (OWASPCheck)",
+   "topic": "security",
+   "st": "done",
+   "fl": 1,
+   "e": "🛡️",
+   "c": "c",
+   "img": "/images/projects/vulnerability-checker/gui.jpg",
+   "stack": "Python, requests, Tkinter, OWASP Top 10",
+   "sum": "A lightweight Python scanner that checks a website for five common OWASP Top 10 problems and rates each finding by risk.",
+   "prob": "Web security mistakes are easy to make and easy to miss. This tool shows how automated scanners find common flaws, in a form that is safe to run on a local test site.",
+   "build": [
+    "Broken access control: looks for publicly reachable sensitive paths such as /admin and /backup.",
+    "Injection: tries a basic SQL injection on common form fields.",
+    "Security misconfiguration and missing security headers: flags absent or weak headers such as CSP, HSTS and X-Frame-Options.",
+    "Outdated components: reads server versions from HTTP headers and flags old ones.",
+    "Prints findings in the terminal, saves them to scan_results.txt with High or Medium risk ratings, and has a Tkinter window (CyberGuard Scan)."
+   ],
+   "res": "A beginner-friendly scanner for local and educational testing, with ratings that show which fix to make first.",
+   "context": "Information Security PBL, NUTECH",
+   "team": "Group of four: Samia Rehman, Isra Saad, Muhammad Abubakar and Muhammad Eesa.",
+   "r": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TechnicalSamia18/Vulnerability-Checker"
+    }
+   ],
+   "gallery": [
+    {
+     "img": "/images/projects/vulnerability-checker/gui.jpg",
+     "alt": "The CyberGuard Scan window with a target address field and a results area"
+    },
+    {
+     "img": "/images/projects/vulnerability-checker/risk-levels.jpg",
+     "alt": "Risk levels used for findings: High and Medium"
+    },
+    {
+     "img": "/images/projects/vulnerability-checker/results.jpg",
+     "alt": "Scan results listing missing security headers with risk ratings"
+    }
+   ]
+  },
+  {
+   "id": "enigmacrypt",
+   "t": "EnigmaCrypt (EnigmaSuite v1.4)",
+   "topic": "low",
+   "st": "done",
+   "e": "🔐",
+   "c": "b",
+   "stack": "x86 Assembly, MASM, Irvine32",
+   "sum": "A console program written entirely in x86 assembly that encrypts, decrypts and analyses files with a simulated three-rotor Enigma machine.",
+   "prob": "The Enigma cipher is a classic example of applied cryptography. Rebuilding it in assembly means handling registers, memory and the stack directly.",
+   "build": [
+    "Rotors I, II and III with odometer-style stepping and Reflector B, so the same key settings both encrypt and decrypt.",
+    "File encryption and decryption through an interactive menu, using MASM and the Irvine32 library.",
+    "Frequency analysis that prints per-character counts with a scaled ASCII bar chart, to show how the cipher hides letter patterns.",
+    "A plugboard table that is currently an identity mapping, left as a future extension."
+   ],
+   "res": "A working Enigma simulation in about as low-level a language as a modern PC allows.",
+   "context": "Computer Organization and Assembly Language PBL, NUTECH",
+   "team": "Group of six: Samia Rehman, Amna Zainab Mali, Muhammad Abdullah, Hassan Shehzad, M. Abubakar Rizwan and Eesa Khurram.",
+   "r": [],
+   "img": "/images/projects/enigmacrypt/build-and-run.jpg",
+   "fl": 1,
+   "gallery": [
+    {
+     "img": "/images/projects/enigmacrypt/build-and-run.jpg",
+     "alt": "The Enigma assembly source in an editor, then assembled and run in PowerShell: a typed message is printed back encrypted"
+    }
+   ]
+  },
+  {
+   "id": "tartarus",
+   "t": "The Depths of Tartarus",
+   "topic": "game",
+   "st": "done",
+   "fl": 1,
+   "e": "🗡️",
+   "c": "",
+   "img": "/images/projects/tartarus/gameplay.jpg",
+   "stack": "JavaScript, Three.js, WebGL, Web Audio, CFG, DFA",
+   "sum": "A browser-based 3D roguelite where you cast spells by typing, a hand-written grammar parser checks them, and the dungeon is a finite automaton.",
+   "prob": "Formal Languages and Automata Theory can feel abstract. This game turns it into rules you play: the dungeon is a finite automaton and every door is guarded by a context-free grammar.",
+   "build": [
+    "A lexer and recursive-descent parser (grammar.js) that checks each typed incantation. Damage is 10 × (1 + nesting depth) × (1 + fury count).",
+    "A dungeon modelled as a finite automaton of rooms q0 to q7, where each door needs a spell that uses its rune and satisfies its grammar rule.",
+    "A fog-of-war map (press M) showing rooms as states and doors as transitions.",
+    "A Celestial Fallen Angel boss fight where standing behind a pillar blocks its beam.",
+    "Procedural audio from the browser’s Web Audio API, with no sound files."
+   ],
+   "res": "A playable dungeon with escalating grammar rules, a boss, and win and death screens.",
+   "context": "Formal Languages and Automata Theory",
+   "r": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TechnicalSamia18/The-Depths-of-Tartarus-CFG-grammar-game-"
+    }
+   ],
+   "gallery": [
+    {
+     "img": "/images/projects/tartarus/gameplay.jpg",
+     "alt": "Exploring a stone chamber with the heads-up display"
+    },
+    {
+     "img": "/images/projects/tartarus/title-screen.jpg",
+     "alt": "Title screen of The Depths of Tartarus"
+    },
+    {
+     "img": "/images/projects/tartarus/spell-terminal.jpg",
+     "alt": "The spell terminal with runes and a CAST button"
+    },
+    {
+     "img": "/images/projects/tartarus/dungeon-map.jpg",
+     "alt": "The dungeon automaton map with rooms and doors"
+    },
+    {
+     "img": "/images/projects/tartarus/boss.jpg",
+     "alt": "The boss chamber"
+    },
+    {
+     "img": "/images/projects/tartarus/death.jpg",
+     "alt": "The death screen"
+    },
+    {
+     "img": "/images/projects/tartarus/escape.jpg",
+     "alt": "The escape screen"
+    }
+   ]
+  },
+  {
+   "id": "alumni-yearbook",
+   "t": "Online Alumni Yearbook Platform",
+   "topic": "web",
+   "st": "done",
+   "fl": 1,
+   "e": "🎓",
+   "c": "b",
+   "img": "/images/projects/alumni-yearbook/home.jpg",
+   "stack": "HTML, Tailwind CSS, Flowbite, JavaScript",
+   "sum": "A multi-page website where NUTECH alumni browse memories by year, share their own, see events and reunions, and get in touch.",
+   "prob": "Paper yearbooks get lost or go out of date. This project explores an online yearbook that stays alive as alumni add to it.",
+   "build": [
+    "A responsive front end built with HTML, Tailwind CSS and Flowbite components.",
+    "A navbar and footer written once and loaded into every page with the JavaScript Fetch API.",
+    "Pages for home, about, memories by year, a Submit Your Memory form, events and reunions, and contact.",
+    "A project report that designs the wider platform: profiles, a memory timeline, a mentorship directory and event RSVPs."
+   ],
+   "res": "A finished, responsive website prototype for the NUTECH yearbook idea, with the wider platform documented in the report.",
+   "context": "ICAT project, supervised by Lec. Tayyaba Kalsoom, NUTECH",
+   "team": "Group of six: M. Abubakar, Samia Rehman, Isra Saad, Eesa Khurram, M. Abdullah and Hassan Shahzad.",
+   "date": "Submitted 13 February 2025",
+   "r": [],
+   "gallery": [
+    {
+     "img": "/images/projects/alumni-yearbook/home.jpg",
+     "alt": "Home page of the NUTECH yearbook website"
+    },
+    {
+     "img": "/images/projects/alumni-yearbook/memories.jpg",
+     "alt": "Memories of 2024 and 2023 photo galleries"
+    },
+    {
+     "img": "/images/projects/alumni-yearbook/submit-memory.jpg",
+     "alt": "The Submit Your Memory form"
+    },
+    {
+     "img": "/images/projects/alumni-yearbook/events.jpg",
+     "alt": "Events and reunions page"
+    },
+    {
+     "img": "/images/projects/alumni-yearbook/about.jpg",
+     "alt": "About page"
+    }
+   ]
+  },
+  {
+   "id": "wrenfield-grand",
+   "t": "Wrenfield Grand",
+   "topic": "game",
+   "st": "wip",
+   "fl": 1,
+   "e": "👻",
+   "c": "",
+   "img": "/images/projects/wrenfield-grand/abandoned-lobby.jpg",
+   "stack": "Flutter, Dart, Flame",
+   "sum": "A 2D supernatural mystery for mobile: investigate an abandoned hotel through two overlapping realities, and pay for visions with your own memories.",
+   "prob": "A design rule drives the game: the supernatural should change how the player investigates, not just decorate the story.",
+   "build": [
+    "A full game design document, requirements, first-room specification, technical architecture and roadmap.",
+    "A Flutter and Flame vertical-slice scaffold: the hotel lobby with six hotspots, clue and session state, and journal and evidence panels.",
+    "Echo Sight: each use spends one of the protagonist’s personal memories to reveal a partial, unreliable vision of the past.",
+    "Atmosphere built with Flame motion: rain, dust, flickering light, moving cobwebs and a breathing vignette."
+   ],
+   "res": "In development. The design is complete and the lobby slice runs. The title screen, prologue, arrival scene, audio and the restored Echo Sight artwork are next.",
+   "context": "Personal project",
+   "date": "Design document updated 10 September 2026",
+   "r": [],
+   "gallery": [
+    {
+     "img": "/images/projects/wrenfield-grand/abandoned-lobby.jpg",
+     "alt": "Concept art of the abandoned hotel lobby"
+    }
+   ]
+  },
+  {
+   "id": "chronocode",
+   "t": "Chronocode",
+   "topic": "game",
+   "st": "wip",
+   "e": "⏳",
+   "c": "d",
+   "img": "/images/projects/chronocode/courtyard.jpg",
+   "stack": "Godot 4.7, GDScript, 3D",
+   "sum": "A 3D narrative puzzle adventure set in the Courtyard of Alexandria, built with the Godot engine.",
+   "prob": "Teach programming ideas (sequencing, conditionals, loops, variables, functions and debugging) through ancient-world puzzles instead of code.",
+   "build": [
+    "A 3D courtyard to explore as the Scribe, with a merchant (Tahut) and a guide (Ash).",
+    "Walk with WASD, look with the mouse, touch things with E, open the tablet with H and the journal with J.",
+    "Character models dropped into a folder are picked up automatically, scaled and animated with idle and walk clips.",
+    "Fourteen texture sets for the environment."
+   ],
+   "res": "In development.",
+   "context": "Personal project",
+   "r": [],
+   "gallery": [
+    {
+     "img": "/images/projects/chronocode/courtyard.jpg",
+     "alt": "The Scribe standing in the Courtyard of Alexandria"
+    },
+    {
+     "img": "/images/projects/chronocode/title-screen.jpg",
+     "alt": "Chronocode title screen"
+    }
+   ]
+  },
+  {
+   "id": "virtual-keyboard",
+   "t": "Virtual Hand Gesture Keyboard",
+   "topic": "vision",
+   "st": "done",
+   "e": "⌨️",
+   "c": "d",
+   "stack": "Python, OpenCV, MediaPipe Tasks API, pynput",
+   "sum": "Type with hand gestures in front of a webcam: hand landmarks become real key presses on a virtual keyboard.",
+   "prob": "A keyboard needs a physical device. This project tests whether a webcam and hand tracking can replace it.",
+   "build": [
+    "Real-time detection of 21 hand landmarks with the MediaPipe Tasks API, using a locally downloaded model file so it runs offline.",
+    "A virtual keyboard drawn with OpenCV, with hover and press animation feedback.",
+    "Real key presses sent with pynput, including Backspace, Caps Lock, Space and Enter.",
+    "A newer Tasks API pipeline instead of the older MediaPipe solutions, for higher accuracy and a more customisable setup."
+   ],
+   "res": "A contactless keyboard that works offline.",
+   "context": "ICAT 2 project, NUTECH",
+   "r": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TechnicalSamia18/Virtual-Keyboard-Computer-vision-"
+    }
+   ],
+   "img": "/images/projects/virtual-keyboard/keyboard.jpg",
+   "gallery": [
+    {
+     "img": "/images/projects/virtual-keyboard/keyboard.jpg",
+     "alt": "The on-screen keyboard drawn over the webcam feed, with caps, backspace, space and arrow keys highlighted in pink"
+    },
+    {
+     "img": "/images/projects/virtual-keyboard/typed-text.jpg",
+     "alt": "Text typed into Notepad with hand gestures"
+    }
+   ]
+  },
+  {
+   "id": "gesture-control",
+   "t": "Improved Gesture Control System",
+   "topic": "vision",
+   "st": "done",
+   "e": "🕹️",
+   "c": "d",
+   "stack": "Python, OpenCV, MediaPipe, GUI automation",
+   "sum": "One Python window for switching between gesture modes such as mouse, volume and keyboard.",
+   "prob": "Separate gesture programs are awkward to switch between. This system puts them behind one interface.",
+   "build": [
+    "A launcher with one button per module that starts the camera and runs the chosen mode.",
+    "MediaPipe hand detection with mode-specific actions, and a status label showing the active gesture.",
+    "Ideas written up as next steps: brightness control, screenshots, an air-drawing mode and a lock gesture."
+   ],
+   "res": "A single interface for the gesture tools.",
+   "context": "ICAT 2 project, NUTECH",
+   "r": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TechnicalSamia18/Gesture-Control-"
+    }
+   ]
+  },
+  {
+   "id": "gesture-mouse-volume",
+   "t": "Gesture-Based Mouse and Volume Control",
+   "topic": "vision",
+   "st": "done",
+   "e": "🔊",
+   "c": "d",
+   "img": "/images/projects/hands-free/mouse.jpg",
+   "stack": "Python, OpenCV, MediaPipe, pyautogui, pycaw",
+   "sum": "Move the cursor with one hand and control the volume with the other, with no touching.",
+   "prob": "Show how computer vision and audio-control libraries can be combined into a touchless interface.",
+   "build": [
+    "Left hand: the middle-finger knuckle moves the cursor, and bending the index finger clicks once, with no repeat while it stays bent.",
+    "Right hand: open palm mutes, fist unmutes, and pinching the thumb and index finger sets the volume from 0 to 100 percent with smoothing.",
+    "Real-time landmark detection with MediaPipe, mouse control with pyautogui and Windows audio control with pycaw."
+   ],
+   "res": "A touchless mouse and volume control that works with any standard webcam.",
+   "context": "Artificial Intelligence PBL, NUTECH",
+   "team": "Report submitted by Samia Rehman; the presentation lists M. Abubakar, Eesa Khurram and Isra Saad.",
+   "r": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TechnicalSamia18/handGestureControl-and-volume-Python"
+    }
+   ],
+   "gallery": [
+    {
+     "img": "/images/projects/hands-free/mouse.jpg",
+     "alt": "Left-hand mouse control mode"
+    },
+    {
+     "img": "/images/projects/hands-free/volume-control.jpg",
+     "alt": "Volume control by pinching, 53 percent"
+    },
+    {
+     "img": "/images/projects/hands-free/mute.jpg",
+     "alt": "Muted with an open palm"
+    }
+   ]
+  },
+  {
+   "id": "treasure",
+   "t": "Treasure Hunt Game",
+   "topic": "game",
+   "st": "done",
+   "e": "💎",
+   "c": "b",
+   "img": "/images/projects/treasure-hunt/room-map.jpg",
+   "stack": "C++, HTML, CSS, graphs, BFS",
+   "sum": "Explore connected rooms to collect treasure within a limited number of moves, and see the shortest route to each treasure.",
+   "prob": "Practise graph data structures and breadth-first search in a game, with a web interface on a C++ backend.",
+   "build": [
+    "Rooms stored as a graph, with BFS used to find and display the shortest path from the entrance to each treasure room.",
+    "Random treasure placement every game, never in the entrance.",
+    "A one-time hint with a riddle for each treasure room.",
+    "A limit of eight moves, and a browser interface running on localhost."
+   ],
+   "res": "A playable game that doubles as a demonstration of BFS.",
+   "context": "Data Structures (CS210), NUTECH",
+   "team": "Submitted by Samia Rehman",
+   "date": "Submitted 31 December 2025",
+   "r": [
+    {
+     "label": "Web version",
+     "url": "https://github.com/TechnicalSamia18/Treasure-Hunt-Game-DSA-with-Web-interface-"
+    },
+    {
+     "label": "Console version",
+     "url": "https://github.com/TechnicalSamia18/Treasure-Hunt-Game-DSA"
+    }
+   ],
+   "gallery": [
+    {
+     "img": "/images/projects/treasure-hunt/room-map.jpg",
+     "alt": "Map of the treasure hunt rooms and their connections"
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "t": "Memory Testing Game",
+   "topic": "game",
+   "st": "done",
+   "e": "🃏",
+   "c": "",
+   "img": "/images/projects/memory-game/gameplay.jpg",
+   "stack": "Java, Swing, AWT, ImageIO",
+   "sum": "A dark-fantasy card-matching game with attempt tracking, built with Java Swing.",
+   "prob": "Apply object-oriented design to a graphical game.",
+   "build": [
+    "Card flipping, attempt tracking, win and lose dialogs and a restart option.",
+    "Model, View and Controller classes that keep game logic separate from the interface.",
+    "Images loaded with ImageIO, and a Swing Timer that flips non-matching cards back after a short delay."
+   ],
+   "res": "A complete, playable game.",
+   "context": "Object-Oriented Programming PBL, NUTECH",
+   "team": "Created by Samia Rehman",
+   "r": [
+    {
+     "label": "Code",
+     "url": "https://github.com/TechnicalSamia18/oop-project-"
+    }
+   ],
+   "gallery": [
+    {
+     "img": "/images/projects/memory-game/gameplay.jpg",
+     "alt": "The memory game board with attempts remaining"
+    }
+   ]
+  },
+  {
+   "id": "library",
+   "t": "Library Management System",
+   "topic": "soft",
+   "st": "done",
+   "e": "📚",
+   "c": "c",
+   "img": "/images/projects/library-management/console.jpg",
+   "stack": "C++",
+   "sum": "A C++ console program for running a library, with separate admin and customer access.",
+   "prob": "Practise structuring a larger C++ program with roles and access control.",
+   "build": [
+    "Admin: add a book, remove a book by title and display the library, protected by a password with three attempts.",
+    "Customer: issue and return books by title, and view what is available.",
+    "Library cards: customers without one can request a card with their details and duration."
+   ],
+   "res": "A working library program with role-based access.",
+   "context": "Programming Fundamentals (CS-120) PBL, NUTECH",
+   "team": "Submitted by Samia Rehman",
+   "date": "Submitted 30 December 2024",
+   "r": [],
+   "gallery": [
+    {
+     "img": "/images/projects/library-management/console.jpg",
+     "alt": "Console menu for customers and administrators"
+    },
+    {
+     "img": "/images/projects/library-management/book-list.jpg",
+     "alt": "Library contents shown in the console"
+    }
+   ]
+  },
+  {
+   "id": "shopease",
+   "t": "ShopEase",
+   "topic": "web",
+   "st": "done",
+   "e": "🛒",
+   "c": "",
+   "stack": "HTML, Tailwind CSS, JavaScript, PHP, MySQL, XAMPP, phpMyAdmin",
+   "sum": "A website with signup, login and contact pages connected to a local MySQL database through PHP and XAMPP.",
+   "prob": "Connect a front end to a real database, so that people can register, sign in and send messages that are stored and can be reviewed.",
+   "build": [
+    "Signup page: new users register with a name, email, password and phone number, and PHP scripts store them in a MySQL database.",
+    "Login page: PHP checks the email and password against the stored data and uses sessions to keep the user signed in across pages.",
+    "Contact Us page: messages are saved in the database for review. The page also shows a map and contact details.",
+    "A database with a users table (name, email, password, phone number) and a messages table (full name, email, subject, message), checked and managed through phpMyAdmin.",
+    "Run locally: the files sit in the htdocs folder of XAMPP and the site opens on localhost."
+   ],
+   "res": "A working signup, login and contact system backed by a database. Password recovery, email verification and online deployment are listed as next steps.",
+   "context": "Database Systems PBL, NUTECH",
+   "r": [],
+   "reflect": "The original source files were lost when a laptop crashed, so the project report is the record of what was built.",
+   "img": "/images/projects/shopease/signup.jpg",
+   "team": "Group of six: Abubakar Rizwan, Eesa Khurram, Hassan Shahzad, Abdullah, Samia Rehman and Isra Saad.",
+   "gallery": [
+    {
+     "img": "/images/projects/shopease/signup.jpg",
+     "alt": "The ShopEase sign-up form with name, email, password and phone fields (sample values replaced)"
+    },
+    {
+     "img": "/images/projects/shopease/contact-page.jpg",
+     "alt": "The ShopEase Contact Us page with a message form and a map (sample values replaced)"
+    },
+    {
+     "img": "/images/projects/shopease/database-design.jpg",
+     "alt": "Database design: a users table and a contact form messages table"
+    }
+   ]
+  },
+  {
+   "id": "nextwave",
+   "t": "NextWave Providers Website",
+   "topic": "web",
+   "st": "done",
+   "e": "🌊",
+   "c": "",
+   "stack": "HTML, Tailwind CSS, Flowbite, JavaScript",
+   "sum": "A multi-page website for NextWave Providers, a digital services company, with a slider home page and pages for services, about, contact and each team member.",
+   "prob": "Plan and build a complete multi-page website as a group, from the layout down to each page’s content.",
+   "build": [
+    "A home page with an image slider (a Flowbite carousel) and a feature section.",
+    "A services page and an overview of six services: SEO, web development, digital marketing, Google Ads, WordPress development and social media handling.",
+    "About and contact pages, plus a personal page for each team member with a short bio and skills.",
+    "The navigation bar and footer written once and reused on every page, styled with Tailwind CSS."
+   ],
+   "res": "A finished multi-page website for the ICT course, built by a team of four.",
+   "context": "ICT PBL, NUTECH",
+   "team": "Team Invincibles: M. Abubakar, Eesa Khurram, Isra Saad and Samia Rehman.",
+   "r": [],
+   "img": "/images/projects/nextwave/home-slider-1.jpg",
+   "date": "December 2024",
+   "reflect": "A few template sections still show placeholder text and sample contact details. They would be replaced with real content before a real launch.",
+   "gallery": [
+    {
+     "img": "/images/projects/nextwave/home-slider-1.jpg",
+     "alt": "Home page with the first image in the slider"
+    },
+    {
+     "img": "/images/projects/nextwave/home-slider-2.jpg",
+     "alt": "The second slide of the home page slider"
+    },
+    {
+     "img": "/images/projects/nextwave/services.jpg",
+     "alt": "Services page with the SEO strategy section"
+    },
+    {
+     "img": "/images/projects/nextwave/best-services.jpg",
+     "alt": "Overview of the six services"
+    },
+    {
+     "img": "/images/projects/nextwave/team-member-page.jpg",
+     "alt": "A team member page with the headline and buttons"
+    }
+   ]
+  },
+  {
+   "id": "terminal",
+   "t": "Dual-Window Terminal Chat",
+   "topic": "low",
+   "st": "done",
+   "e": "💬",
+   "c": "",
+   "stack": "8086 Assembly, MASM, BIOS interrupts",
+   "sum": "A 16-bit assembly program that splits the screen in two to simulate a local chat between two terminals.",
+   "prob": "See how much a text interface needs when you talk to the hardware directly.",
+   "build": [
+    "An 80×25 text screen split into an upper input window (rows 0 to 11), a separator line and a lower mirror window (rows 13 to 24).",
+    "Direct use of BIOS interrupts 10h for video and 16h for the keyboard.",
+    "Typed characters appear in the upper window and are mirrored in the lower one, with cursor tracking, word wrapping and Escape to quit."
+   ],
+   "res": "A responsive chat simulation with no runtime engine.",
+   "context": "Assembly language project, NUTECH",
+   "r": [],
+   "img": "/images/projects/terminal/split-screen.jpg",
+   "gallery": [
+    {
+     "img": "/images/projects/terminal/split-screen.jpg",
+     "alt": "Emulator screen split in two: the text typed in the upper window is mirrored in the lower window"
+    }
+   ]
+  },
+  {
+   "id": "door-lock",
+   "t": "Secure Door Lock with Motion Detection",
+   "topic": "hw",
+   "st": "done",
+   "e": "🔒",
+   "c": "b",
+   "img": "/images/projects/secure-door-lock/circuit.jpg",
+   "stack": "Digital logic ICs, 555 timer, PIR sensor",
+   "sum": "A door lock built from digital logic chips: password check, motion sensing and a latching alarm.",
+   "prob": "Build a working security circuit from basic logic gates instead of a microcontroller.",
+   "build": [
+    "Password check with XNOR gates (74LS266) feeding an AND gate (74LS08) that goes high only when every bit matches.",
+    "A PIR motion sensor (HC-SR501) and an OR gate (74LS32) that trigger the alarm on a wrong password or on motion.",
+    "A JK flip-flop (74LS76) latches the alarm, and a 555 timer supplies a 10 Hz clock; a reset button clears it.",
+    "A buzzer and LED for the alarm."
+   ],
+   "res": "A latching alarm circuit with password, motion and reset behaviour.",
+   "context": "Digital Logic Design, NUTECH",
+   "team": "Group of six: Isra Saad, M. Abdullah, M. Abubakar, Samia Rehman, Hassan Shehzad and Eesa Khurram.",
+   "r": [],
+   "gallery": [
+    {
+     "img": "/images/projects/secure-door-lock/circuit.jpg",
+     "alt": "Circuit diagram of the door lock system"
+    }
+   ]
+  },
+  {
+   "id": "arduino-car",
+   "t": "Bluetooth-Controlled Four-Wheel Drive Car",
+   "topic": "hw",
+   "st": "done",
+   "e": "🚗",
+   "c": "c",
+   "img": "/images/projects/arduino-car/car.jpg",
+   "stack": "Arduino UNO, HC-05 Bluetooth, Adafruit AFMotor",
+   "sum": "A four-wheel-drive car that you steer from a phone or PC over Bluetooth.",
+   "prob": "Control four DC motors wirelessly with a small set of commands.",
+   "build": [
+    "An HC-05 module forwards single-letter commands (F, B, L, R) at 9600 baud to an Arduino UNO.",
+    "The Adafruit AFMotor library drives four DC motors through a motor shield.",
+    "The motors stop on every new command to avoid abrupt reversals; turns use opposite-side motor directions."
+   ],
+   "res": "A working remote-controlled car.",
+   "context": "Digital Logic Design, NUTECH",
+   "team": "Group of six, with a report dated 30 May 2025.",
+   "r": [],
+   "gallery": [
+    {
+     "img": "/images/projects/arduino-car/car.jpg",
+     "alt": "The finished car with Arduino and motor shield"
+    }
+   ]
+  },
+  {
+   "id": "sdwan",
+   "t": "AI and ML for SD-WAN Security and Intelligence",
+   "topic": "research",
+   "st": "done",
+   "e": "📄",
+   "c": "b",
+   "img": "/images/projects/sd-wan/three-layers.jpg",
+   "stack": "Research paper and article review",
+   "sum": "A paper on how AI and machine learning can improve security, traffic classification and routing in software-defined WANs.",
+   "prob": "Static rules cannot keep up with changing traffic and threats in an SD-WAN.",
+   "build": [
+    "A review of how AI and ML support traffic classification, anomaly detection, Zero-Trust access and adaptive routing.",
+    "A summary of a published study of a three-layer design (control, data and learning layers) that reports lower latency and packet loss than a static SD-WAN.",
+    "Discussion of open challenges: data privacy, model drift and explainability."
+   ],
+   "res": "A written paper and a presentation.",
+   "context": "Computer Networks PBL (Lec. Naveed Yousuf), NUTECH",
+   "team": "Isra Saad, Samia Rehman and M. Abubakar",
+   "r": [],
+   "gallery": [
+    {
+     "img": "/images/projects/sd-wan/three-layers.jpg",
+     "alt": "Control, data and learning layers of an AI-enhanced SD-WAN"
+    }
+   ]
+  },
+  {
+   "id": "non-euclidean-threshold",
+   "t": "The Non-Euclidean Threshold",
+   "topic": "game",
+   "st": "done",
+   "e": "🌀",
+   "c": "d",
+   "img": "/images/projects/non-euclidean-threshold/archway.jpg",
+   "stack": "Python, Pygame, NFA",
+   "sum": "A visual novel whose story is driven by a non-deterministic finite automaton, so several timelines exist at once until they collapse.",
+   "prob": "Make an automata-theory idea into a story engine.",
+   "build": [
+    "The story is a formal NFA: states for each chamber and an input alphabet of North, Investigate and Meditate.",
+    "A transition can lead to several states at once, so multiple story timelines run in parallel.",
+    "Endings: an accepting state wins, the madness state loses, and an empty set of states ends the game.",
+    "Word-wrapped text, illustrated backgrounds and a heads-up display built in Pygame."
+   ],
+   "res": "A playable story engine with winning and losing endings.",
+   "context": "Theory of Automata, NUTECH",
+   "r": [],
+   "gallery": [
+    {
+     "img": "/images/projects/non-euclidean-threshold/archway.jpg",
+     "alt": "The archway scene"
+    },
+    {
+     "img": "/images/projects/non-euclidean-threshold/madness.jpg",
+     "alt": "The madness scene"
+    }
+   ]
+  },
+  {
+   "id": "farm2market",
+   "t": "Farm2Market (CAYU Global Hackathon)",
+   "topic": "web",
+   "st": "done",
+   "e": "🌍",
+   "c": "b",
+   "img": "/images/projects/farm2market/landing-design.jpg",
+   "stack": "HTML, CSS, JavaScript, Tailwind CSS (front end), plus a back end",
+   "sum": "A full-stack website that connects African smallholder farmers with international buyers, built with a remote international team for the CAYU Global Hackathon.",
+   "prob": "African smallholder farmers work small plots that international buyers, used to large industrial farms, rarely notice. The team found three results: low and unstable income, post-harvest losses and hard-to-reach buyers.",
+   "build": [
+    "Finding the problem: a teammate who lives in Africa visited smallholder farmers to see how they sell their produce.",
+    "Research first: the team researched the market, collected data and brainstormed how a platform could help.",
+    "Branding: the team designed the Farm & Market logo together.",
+    "The website: a landing page built as a slider, with a front end in HTML, CSS, JavaScript and Tailwind CSS and a back end behind it.",
+    "The pitch described four features: supply aggregation, buyer intelligence, automated outreach and order confirmation, with a 5 percent commission and 95 percent of sales going to farmers."
+   ],
+   "res": "The pitch deck reports early traction after one week of operation: a $537 test batch delivered and paid out to farmers, a $5,000 follow-on order pending a quality check, 3 farmer partners and 1 international buyer.",
+   "context": "CAYU Global Hackathon (international, remote)",
+   "team": "An international team working remotely from different countries.",
+   "r": [],
+   "gallery": [
+    {
+     "img": "/images/projects/farm2market/landing-design.jpg",
+     "alt": "Landing page design from the project files, a full-width hero with the headline Transforming the World Through Agriculture. The built site is no longer available."
+    },
+    {
+     "img": "/images/projects/farm2market/problem.jpg",
+     "alt": "Problem slide: low and unstable income, post-harvest losses and hard-to-reach buyers"
+    },
+    {
+     "img": "/images/projects/farm2market/solution.jpg",
+     "alt": "Solution slide: aggregate supply, access global markets, distribute fair income"
+    },
+    {
+     "img": "/images/projects/farm2market/impact.jpg",
+     "alt": "Impact slide: higher incomes, reduced spoilage and scalable inclusivity"
+    },
+    {
+     "img": "/images/projects/farm2market/traction.jpg",
+     "alt": "Early traction slide"
+    },
+    {
+     "img": "/images/projects/farm2market/features.jpg",
+     "alt": "Platform features slide"
+    },
+    {
+     "img": "/images/projects/farm2market/revenue.jpg",
+     "alt": "Revenue slide: 5 percent commission, 95 percent to farmers"
+    }
+   ],
+   "role": "Most of the development",
+   "reflect": "The original source files are no longer available, so the pitch deck and slides are the record of what the team built."
+  }
+ ],
+ "devlogs": [],
+ "notes": [
+  {
+   "id": "gestures-to-keystrokes",
+   "t": "From hand landmarks to keystrokes",
+   "c": "how",
+   "m": "4 min",
+   "s": "How a webcam, hand tracking and input events can work together in a contactless keyboard.",
+   "topic": "vision",
+   "related": "hands-free",
+   "sections": [
+    {
+     "heading": "The idea",
+     "body": "A keyboard is usually a physical grid. In a hand-gesture keyboard, the grid lives on screen and a webcam becomes the pointing device. My Virtual Hand Gesture Keyboard brings together OpenCV, MediaPipe Tasks and pynput to turn hand movement into real key presses.",
+     "img": "",
+     "alt": ""
+    },
+    {
+     "heading": "Following a hand",
+     "body": "MediaPipe provides 21 hand landmarks. The position of a fingertip can be mapped onto an on-screen key while the rest of the hand provides context for a gesture. Tracking and input should stay separate: the camera finds a hand; the keyboard decides what a gesture means.",
+     "img": "",
+     "alt": ""
+    },
+    {
+     "heading": "Making it feel like a keyboard",
+     "body": "A contactless interface still needs familiar feedback. The virtual keys show hover and press states, and the layout includes Backspace, Caps Lock, Space and Enter. Those ordinary details make the experiment usable rather than just novel.",
+     "img": "",
+     "alt": ""
+    },
+    {
+     "heading": "The larger experiment",
+     "body": "The keyboard is part of a wider hands-free suite exploring mouse movement, clicks, drawing and volume control. Different controls can share a hand-tracking foundation while keeping their interaction rules distinct.",
+     "img": "",
+     "alt": ""
+    }
+   ],
+   "img": ""
+  },
+  {
+   "id": "grammar-as-gameplay",
+   "t": "When a grammar becomes a game mechanic",
+   "c": "why",
+   "m": "4 min",
+   "s": "Making automata theory tangible in The Depths of Tartarus.",
+   "topic": "game",
+   "related": "tartarus",
+   "sections": [
+    {
+     "heading": "Beyond a classroom exercise",
+     "body": "Formal languages describe which strings belong to a language. I wanted the rules to feel consequential, not just sit on a page, so I used them as the basis for spell casting in a browser-based dungeon.",
+     "img": "",
+     "alt": ""
+    },
+    {
+     "heading": "Spells with structure",
+     "body": "Incantations are checked by a custom grammar engine using recursive parsing and nested expressions. Valid syntax lets a spell through; the depth and operators in that syntax can affect its strength. The parser is not just a demonstration—it changes what happens in the game.",
+     "img": "",
+     "alt": ""
+    },
+    {
+     "heading": "Rooms as states",
+     "body": "Movement through the dungeon takes inspiration from deterministic finite automata. Rooms have transitions, gated routes and hazards; reaching the boss arena becomes an accepting state. It is one way to make an abstract model something a player can explore.",
+     "img": "",
+     "alt": ""
+    }
+   ],
+   "img": ""
+  },
+  {
+   "id": "security-headers",
+   "t": "Why missing security headers matter",
+   "c": "how",
+   "m": "3 min",
+   "s": "A small check that can reveal a larger configuration problem.",
+   "topic": "security",
+   "related": "vulnerability-checker",
+   "sections": [
+    {
+     "heading": "The quiet part of a response",
+     "body": "When a browser receives a response, its headers can tell it how to handle scripts, framing and content types. Missing protective headers do not prove a site is exploitable, but they can expose a configuration worth reviewing.",
+     "img": "",
+     "alt": ""
+    },
+    {
+     "heading": "From finding to action",
+     "body": "My Vulnerability Checker scans for common web-security mistakes, including missing security headers, and gives findings a risk level. The goal is quick, prioritised feedback for local and educational testing—not a guarantee that a site is secure.",
+     "img": "",
+     "alt": ""
+    },
+    {
+     "heading": "What a scanner cannot know",
+     "body": "Automated checks are a starting point. A useful report explains the issue and helps a developer decide what to investigate next. It should never replace careful review, testing and a clear understanding of the application.",
+     "img": "",
+     "alt": ""
+    }
+   ],
+   "img": ""
+  }
+ ],
+ "places": [
+  {
+   "type": "been",
+   "e": "🏡",
+   "t": "Islamabad",
+   "line": "Home base.",
+   "id": "o4g9jkh",
+   "img": ""
+  },
+  {
+   "type": "been",
+   "e": "🥾",
+   "t": "Margalla trails",
+   "line": "Trail 5 and other paths in the hills.",
+   "id": "1c6g3mx",
+   "img": ""
+  },
+  {
+   "type": "been",
+   "e": "🌲",
+   "t": "Murree",
+   "line": "Pine-covered hills north of Islamabad.",
+   "id": "tf7f6k6",
+   "img": ""
+  },
+  {
+   "type": "been",
+   "e": "🌄",
+   "t": "Bhurban",
+   "line": "A quiet hill resort near Murree.",
+   "id": "nunx70m",
+   "img": ""
+  },
+  {
+   "type": "been",
+   "e": "💧",
+   "t": "Khanpur Dam",
+   "line": "A lake and dam in Khyber Pakhtunkhwa.",
+   "id": "ebzsk6g",
+   "img": ""
+  },
+  {
+   "type": "been",
+   "e": "⛰️",
+   "t": "Chapar",
+   "line": "Add a line about it.",
+   "id": "wwdepp6",
+   "img": ""
+  },
+  {
+   "type": "been",
+   "e": "🕋",
+   "t": "Makkah",
+   "line": "Saudi Arabia.",
+   "id": "z53bidj",
+   "img": ""
+  },
+  {
+   "type": "been",
+   "e": "🕌",
+   "t": "Madinah",
+   "line": "Saudi Arabia.",
+   "id": "q6nveuz",
+   "img": ""
+  },
+  {
+   "type": "dream",
+   "e": "🏮",
+   "t": "China",
+   "line": "Great Wall, big cities and a lot of food.",
+   "id": "747qfd8",
+   "img": ""
+  },
+  {
+   "type": "dream",
+   "e": "⛩️",
+   "t": "Japan",
+   "line": "Temples, trains and tiny details.",
+   "id": "0cffkh1",
+   "img": ""
+  },
+  {
+   "type": "dream",
+   "e": "🚠",
+   "t": "Switzerland",
+   "line": "Mountains and mountain railways.",
+   "id": "8n295i7",
+   "img": ""
+  },
+  {
+   "type": "dream",
+   "e": "🍁",
+   "t": "Canada",
+   "line": "Lakes, forests and wide open space.",
+   "id": "7hmf50s",
+   "img": ""
+  },
+  {
+   "type": "dream",
+   "e": "🏯",
+   "t": "Korea",
+   "line": "Palaces, street food and a lot of culture.",
+   "id": "oyugxsw",
+   "img": ""
+  }
+ ],
+ "books": [
+  {
+   "id": "like-the-flowing-river",
+   "t": "Like the Flowing River",
+   "a": "Paulo Coelho",
+   "s": "Finished",
+   "n": "",
+   "c": "#DCC7E0",
+   "h": 172
+  },
+  {
+   "id": "the-subtle-art-of-not-giving-a-fck",
+   "t": "The Subtle Art of Not Giving a F*ck",
+   "a": "Mark Manson",
+   "s": "Finished",
+   "n": "",
+   "c": "#FBE8A6",
+   "h": 150
+  },
+  {
+   "id": "the-silent-patient",
+   "t": "The Silent Patient",
+   "a": "Alex Michaelides",
+   "s": "Finished",
+   "n": "",
+   "c": "#C9E6D6",
+   "h": 165
+  },
+  {
+   "t": "Pulling Your Own Strings",
+   "a": "Dr. Wayne W. Dyer",
+   "s": "Reading now",
+   "n": "Currently on my reading shelf.",
+   "c": "#E8998D",
+   "h": 170,
+   "id": "3u70m8a"
+  }
+ ],
+ "kitchen": [
+  {
+   "e": "🍝",
+   "t": "Pasta and noodles",
+   "sp": 1,
+   "items": [
+    "White sauce pasta",
+    "Alfredo",
+    "Spaghetti",
+    "Macaroni",
+    "Chow mein",
+    "Noodles"
+   ],
+   "id": "zvur7f4",
+   "img": ""
+  },
+  {
+   "e": "🍕",
+   "t": "Snacks and bakes",
+   "items": [
+    "Pizza",
+    "Namak paare (fried)",
+    "Mug cake"
+   ],
+   "id": "tijqdqe",
+   "sp": false,
+   "img": ""
+  },
+  {
+   "e": "🌯",
+   "t": "Wraps and mains",
+   "items": [
+    "Wraps",
+    "Burritos",
+    "Chicken roast"
+   ],
+   "id": "a0v41s0",
+   "img": ""
+  },
+  {
+   "e": "☕",
+   "t": "Hot drinks",
+   "items": [
+    "Chai (tea)",
+    "Coffee"
+   ],
+   "id": "tup1sxx",
+   "img": ""
+  }
+ ],
+ "timeline": [
+  {
+   "when": "2026",
+   "t": "1st place, Fastn Online Hackathon (international)",
+   "p": "Team Alert Box (RevPulse): a multi-tenant B2B SaaS built on Fastn that routes alerts from HubSpot and Google Drive to Slack, Telegram, Discord and a Google Sheets audit log.",
+   "id": "tl-fastn"
+  },
+  {
+   "when": "2026",
+   "t": "Kiroween 2026 hackathon (international)",
+   "p": "Built Dead Man's Gaze, a first-person browser horror game played with your eyes and voice: MediaPipe blink detection, Web Speech API spells and a keyboard fallback.",
+   "id": "tl-kiroween"
+  },
+  {
+   "when": "2026",
+   "t": "GDG DevFest Pakistan Buildathon (national)",
+   "p": "Built Feelora for the \"Agents of Change\" track: a gentle AI space for people with alexithymia, with a strict-persona Gemini agent that never tells you what you feel.",
+   "id": "tl-devfest"
+  },
+  {
+   "when": "2026",
+   "t": "Pitch competition, Zindagi Prize",
+   "p": "Participated in a pitch competition hosted by Zindagi Prize.",
+   "id": "tl-zindagi"
+  },
+  {
+   "when": "September 2026",
+   "t": "Cybersecurity job simulation",
+   "p": "Identity and access management with Tata Consultancy Services, with documentation and presentations for stakeholders.",
+   "id": "cwpvarz"
+  },
+  {
+   "when": "Summer 2026",
+   "t": "Summer intern, ISPR",
+   "p": "Completed a summer internship at Inter-Services Public Relations, Pakistan, and received a completion certificate.",
+   "id": "qlhglk2"
+  },
+  {
+   "when": "July 2026",
+   "t": "Data analytics job simulation",
+   "p": "A Tableau dashboard and Excel analysis for Deloitte Australia.",
+   "id": "fiqhqmr"
+  },
+  {
+   "when": "Summer internship",
+   "t": "Alkhidmat Foundation",
+   "p": "Finished with a Pass and an Outstanding remark.",
+   "id": "emzjq68"
+  }
+ ],
+ "nature": [],
+ "badges": [
+  {
+   "kind": "Achievement",
+   "t": "1st place, Fastn Online Hackathon 2026 (international)",
+   "line": "Team Alert Box (RevPulse)",
+   "id": "fastn-win"
+  },
+  {
+   "kind": "Achievement",
+   "t": "Kiroween 2026 hackathon (international)",
+   "line": "Dead Man's Gaze, a blink-and-voice horror game",
+   "id": "kiroween"
+  },
+  {
+   "kind": "Achievement",
+   "t": "GDG DevFest Pakistan Buildathon (national)",
+   "line": "Feelora, built for the \"Agents of Change\" track",
+   "id": "devfest-buildathon"
+  },
+  {
+   "kind": "Achievement",
+   "t": "Pitch competition participant",
+   "line": "Hosted by Zindagi Prize",
+   "id": "zindagi-prize"
+  },
+  {
+   "kind": "Certification",
+   "t": "2 leadership certificates",
+   "line": "Aspire Institute",
+   "id": "ml0z1rb"
+  },
+  {
+   "kind": "Certification",
+   "t": "Microsoft Office Specialist: Word",
+   "line": "Microsoft",
+   "id": "ehwze8z"
+  },
+  {
+   "kind": "Certification",
+   "t": "Certificates of Appreciation",
+   "line": "ASME and BlackBox Community",
+   "id": "ean0g4r"
+  },
+  {
+   "kind": "Certification",
+   "t": "IBM SkillsBuild AI Summer Challenge",
+   "line": "Rewriting the Code",
+   "id": "awodblk"
+  },
+  {
+   "kind": "Certification",
+   "t": "Flutter fundamentals course",
+   "line": "Udemy",
+   "id": "u1ppv14"
+  },
+  {
+   "kind": "Certification",
+   "t": "Future Synergy Summit",
+   "line": "1-week intensive",
+   "id": "n7sxxq0"
+  },
+  {
+   "kind": "Achievement",
+   "t": "95% in a project-based learning course",
+   "line": "",
+   "id": "5b7vri8"
+  },
+  {
+   "kind": "Achievement",
+   "t": "Poster competition finalist",
+   "line": "",
+   "id": "nxff9ue"
+  },
+  {
+   "kind": "Achievement",
+   "t": "CAYU Global Hackathon participant",
+   "line": "",
+   "id": "y7x9kl8"
+  }
+ ],
+ "skills": [
+  {
+   "g": "Languages",
+   "items": [
+    "C++",
+    "C#",
+    "Python",
+    "Java",
+    "Dart",
+    "JavaScript",
+    "PHP",
+    "SQL",
+    "x86 Assembly"
+   ],
+   "id": "s46nsm3"
+  },
+  {
+   "g": "Data and AI",
+   "items": [
+    "OpenCV",
+    "MediaPipe",
+    "Pandas",
+    "NumPy",
+    "Matplotlib"
+   ],
+   "id": "q4bbo6u"
+  },
+  {
+   "g": "Security",
+   "items": [
+    "OWASP Top 10",
+    "Identity and access management",
+    "Vulnerability assessment"
+   ],
+   "id": "5zsl3o6"
+  },
+  {
+   "g": "Web, data and tools",
+   "items": [
+    "HTML and CSS",
+    "Tailwind CSS",
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB",
+    "Git and GitHub",
+    "Godot",
+    "Flutter",
+    "Figma",
+    "Tableau"
+   ],
+   "id": "mlhkbts"
+  }
+ ],
+ "community": [
+  {
+   "id": "literary-debate",
+   "t": "Literary and Debate Society: English debate captain"
+  },
+  {
+   "t": "BlackBox campus lead",
+   "id": "vfg63mn"
+  },
+  {
+   "t": "Google Developer Group",
+   "id": "e889liv"
+  },
+  {
+   "t": "AWS Society",
+   "id": "dh6ghxj"
+  },
+  {
+   "t": "ASME events",
+   "id": "g1ap0bk"
+  },
+  {
+   "t": "Aspire ambassador",
+   "id": "l1dnwdf"
+  },
+  {
+   "t": "Drama club",
+   "id": "h7hw66u"
+  },
+  {
+   "t": "Rewriting the Code",
+   "id": "z1p90si"
+  },
+  {
+   "t": "Technical writing for BlackBox",
+   "id": "o90gs0u"
+  }
+ ],
+ "site": {
+  "h1": "Software engineer building secure, intelligent systems.",
+  "sub": "I design and build software across computer vision, cybersecurity and systems programming, from hand-tracking interfaces to vulnerability scanners and cipher engines.",
+  "abt": "I turn hard problems into working software.",
+  "bio": "I'm Samia Rehman, a software engineer who enjoys turning hard problems into working software. My strongest work sits where computer vision, cybersecurity and systems programming meet: hand-tracking interfaces built on OpenCV and MediaPipe, a vulnerability scanner based on the OWASP Top 10, and an Enigma cipher engine written in x86 assembly. I have also completed job simulations in identity and access management with Tata Consultancy Services and in data analytics with Deloitte, and I write clearly about technical ideas so others can follow them. I am looking for a role where I can build reliable, well-structured software as part of a team.",
+  "email": "samia.rehman11491@gmail.com",
+  "github": "https://github.com/TechnicalSamia18",
+  "linkedin": "https://www.linkedin.com/in/samia-rehman-b0266b335",
+  "photo": "/images/profile.jpeg",
+  "degree": "BS Computer Science",
+  "cgpa": "3.68",
+  "langs": "English (advanced) and Urdu (native)."
+ }
+}

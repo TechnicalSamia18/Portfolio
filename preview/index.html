@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Samia Rehman | Software Engineer</title>
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<script>
+// If anything fails to start, say so on the page (with details) instead of showing a blank screen.
+(function(){
+function env(){try{var w=window,k=[];try{k=Object.keys(w).filter(function(x){return /claude|artifact|storage|fs$|runtime/i.test(x)})}catch(e){}
+return ['ua: '+navigator.userAgent,'top===self: '+(w.top===w.self),'href: '+String(location.href).slice(0,80),'readyState: '+document.readyState,
+'matchMedia: '+typeof w.matchMedia,'IntersectionObserver: '+typeof w.IntersectionObserver,'ResizeObserver: '+typeof w.ResizeObserver,'rAF: '+typeof w.requestAnimationFrame,
+'history.replaceState: '+typeof history.replaceState,'globals: '+k.join(',')].join('\n')}catch(e){return 'env error '+e}}
+function show(m){var r=document.getElementById('root');if(!r)return;var d=document.createElement('pre');d.style.cssText='margin:16px;padding:14px;border:2px solid #b64f6b;border-radius:12px;background:#fff;color:#3b2a3f;font:12px/1.5 monospace;white-space:pre-wrap;word-break:break-all';d.textContent='The preview hit a problem:\n'+m+'\n\n'+env();r.appendChild(d)}
+addEventListener('error',function(e){show(String(e.message)+'\n'+(e.error&&e.error.stack?String(e.error.stack).slice(0,1800):'')+'\n@ '+e.filename+':'+e.lineno+':'+e.colno)});
+addEventListener('unhandledrejection',function(e){show('promise: '+String(e.reason&&e.reason.stack||e.reason).slice(0,1800))})
+})()
+</script>
+</head>
+<body><div id="root"><p style="font:16px sans-serif;padding:24px;color:#8e6c88">Loading portfolio…</p></div><script type="module" src="./main.tsx"></script></body>
+</html>
