@@ -1,4 +1,4 @@
-# Samia Rehman — Portfolio Website
+# Samia Rehman - Portfolio Website
 
 My personal portfolio: [samiarehman.dev](https://samiarehman.dev)
 
