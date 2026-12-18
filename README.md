@@ -1,6 +1,6 @@
 # Samia Rehman - Portfolio Website
 
-My personal portfolio: [samiarehman.dev](https://samiarehman.dev)
+My personal portfolio: [samiarehman.dev](https://portfolio-technicalsamia18.vercel.app/)
 
 A fast, fully static personal website that presents my work as a software engineer — 27 project case studies, notes and devlogs, a résumé page, hackathon achievements and certifications, and a lighter off-duty side (books, places, kitchen). Light and dark themes, keyboard- and screen-reader friendly, no tracking.
 
